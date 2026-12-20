@@ -1,0 +1,20 @@
+name: Release brick
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    uses: MASS4ORG/brick-workflows/.github/workflows/release.yml@v2
+    secrets:
+      BRICKS_SIGNING_KEY: ${{ secrets.BRICKS_SIGNING_KEY }}
+      BRICKS_STORE_ACCESS_TOKEN: ${{ secrets.BRICKS_STORE_ACCESS_TOKEN }}
+    with:
+      twin: false
+      precast: false
+      source-tests: Brick~/Tests/Gaya.CSharp.Tests/Gaya.CSharp.Tests.csproj

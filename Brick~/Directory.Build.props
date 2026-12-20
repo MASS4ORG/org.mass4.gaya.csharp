@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <BrickDir>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)..'))</BrickDir>
+    <GayaDir Condition="'$(GayaDir)' == ''">$([MSBuild]::NormalizeDirectory('$(BrickDir)../../Turian/Gaya'))</GayaDir>
+    <UseLocalGaya Condition="'$(NoLocalPackages)' != 'true' And Exists('$(GayaDir)Gaya.Sdk/Gaya.Sdk.csproj')">true</UseLocalGaya>
+    <GayaVersion>5.15.0</GayaVersion>
+    <LangVersion>latest</LangVersion><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile><EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <TreatWarningsAsErrors Condition="'$(CI)' == 'true'">true</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>

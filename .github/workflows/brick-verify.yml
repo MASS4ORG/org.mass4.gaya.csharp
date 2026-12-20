@@ -1,0 +1,14 @@
+name: Brick
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  brick:
+    uses: MASS4ORG/brick-workflows/.github/workflows/verify.yml@v2
+    with:
+      twin: false
+      precast: false
+      source-tests: Brick~/Tests/Gaya.CSharp.Tests/Gaya.CSharp.Tests.csproj

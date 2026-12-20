@@ -1,0 +1,16 @@
+{
+  "id": "org.mass4.gaya.csharp",
+  "version": "0.1.0",
+  "displayName": "C#",
+  "description": "C# language server and debugger contributions for Gaya Studio.",
+  "author": "MASS4",
+  "license": "MIT",
+  "scopes": ["studio"],
+  "editorOnly": true,
+  "livePlugin": false,
+  "engines": { "gaya": ">=0.0" },
+  "categories": ["gaya:editor"],
+  "keywords": ["csharp", "lsp", "debugger"],
+  "roles": { "source": "Brick~/Source", "precast": "Brick~/Precast", "tests": "Brick~/Tests" },
+  "exclude": ["Brick~/Tests", ".github", ".gitignore", "**/bin", "**/obj"]
+}
