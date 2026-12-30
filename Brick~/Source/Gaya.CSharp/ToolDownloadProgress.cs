@@ -37,7 +37,7 @@ sealed class ToolDownloadProgress : IChromeItem
         }
         if (text.Length > 0)
         {
-            gui.DrawText(text, ThemeTokens.Current.Text(12f), ThemeTokens.Current.InkDim, centerInRect: false);
+            gui.DrawText(text, color: ThemeTokens.Current.InkDim, centerInRect: false);
         }
     }
 }

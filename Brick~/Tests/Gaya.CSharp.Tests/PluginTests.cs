@@ -84,7 +84,7 @@ public sealed class PluginTests
             if (expected.Length > 0)
             {
                 var theme = ThemeTokens.Current;
-                gui.DrawText(expected, theme.Text(12f), theme.InkDim, centerInRect: false);
+                gui.DrawText(expected, color: theme.InkDim, centerInRect: false);
             }
         }));
 
