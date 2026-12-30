@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <PropertyGroup><TargetFramework>net11.0</TargetFramework><Version>0.1.0</Version></PropertyGroup>
+  <PropertyGroup><TargetFramework>net11.0</TargetFramework><Version>0.2.0</Version></PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="$(GayaDir)Gaya.Sdk/Gaya.Sdk.csproj" Private="false" Condition="'$(UseLocalGaya)' == 'true'" />
     <PackageReference Include="MASS4.Gaya.Sdk" Version="$(GayaVersion)" ExcludeAssets="runtime" Condition="'$(UseLocalGaya)' != 'true'" />
